@@ -141,3 +141,21 @@ analysis/       data analytics notebook + report (PDF/HTML) + design FAQ — see
 - **The offline agent:** without an `ANTHROPIC_API_KEY`, the AI agent runs as a deterministic planner using the same tools. With a key, Claude chooses the queries, and its answer is re-checked by code.
 - **Simulated actions:** the "Pause rollout" and "Block pattern" buttons change the simulated world. In production they would call the release tool or the fraud engine.
 - **Email buttons:** they link to the dashboard address set in Settings (`http://localhost:8000` by default), so they work on the presenting laptop.
+
+
+## Screenshots
+
+**Live dashboard: Lumio detects a card network problem**
+![Live dashboard](screenshots/01-live-dashboard.png)
+
+**All card payments affected, UPI normal**
+![Segment health](screenshots/02-segment-health.png)
+
+**How Lumio found the cause**
+![Investigation steps](screenshots/05-investigation-steps.png)
+
+**Automatic alert email**
+![Alert email](screenshots/06-alert-email.png)
+
+**Results: 19 of 19 planted events handled in the simulated demo**
+![Results](screenshots/09-proof-results.png)
